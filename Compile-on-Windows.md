@@ -1,0 +1,3 @@
+Currently, all the projects and solutions are using `Visual Studio 2015` (`v140` compiler) to build. All necessary dependencies are included as submodules in `3rdparty` folder. In order to build `*.scr` files, you can simply open `src\rssavers.sln` solution file and build `Debug` or `Release` configurations. Output files will be placed in `.\bin` directory
+
+In order to build installer, your dev-environment must have Inno Setup installed with location of `ìscc.exe` added to your system `%PATH%` environment variable. Open the same `src\rssavers.sln` solution file and build `Installer` configuration. Resulting installer executable could be found in `installer\output\*.exe` on successful build.
