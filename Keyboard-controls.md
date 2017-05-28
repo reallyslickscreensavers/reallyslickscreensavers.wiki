@@ -1,5 +1,3 @@
-# Keyboard controls
-
 ##### Available in all screensavers
 `s` — Toggle statistics on and off
 
